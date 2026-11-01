@@ -64,72 +64,228 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Tyro Payments is an ASX-listed Australian payments company (ASX:TYR) and one of the country's
-largest merchant acquirers outside the major banks, holding its own Australian banking licence.
-Founded in 2003, Tyro provides EFTPOS terminals, in-person and online card acceptance, and
-integrated payments for more than 70,000 Australian merchants across hospitality, retail and
-health. Home market is Australia.
+Tyro Payments is an ASX-listed Australian payments company and one of the country's largest merchant acquirers outside the major banks, holding its own banking licence. Founded in 2003, Tyro provides EFTPOS terminals, in-person and online card acceptance, and integrated payments for more than 70,000 Australian merchants across hospitality, retail and health. Its developer surface, Tyro Connect, is a genuinely API-first platform: a REST API family (served from https://api.tyro.com/connect and secured with OpenID Connect / OAuth 2.0) that links Point of Sale software, ordering, booking, loyalty and reporting apps to Tyro merchants, alongside Tyro.js, mobile SDKs and Tap to Pay (SoftPOS) for card-present and online payments. Home market is Australia.
 
-Tyro's developer surface, **Tyro Connect**, is a genuinely API-first platform. It exposes a family
-of versioned REST APIs served from a single base URL — `https://api.tyro.com/connect` — secured with
-OpenID Connect / OAuth 2.0 (Auth0-backed, client-credentials and device-code flows). Alongside the
-APIs, Tyro ships **Tyro.js**, mobile SDKs, and **Tap to Pay** (SoftPOS) for card-present and online
-payments.
+**Areas:** Payments · Australia · Merchant Acquiring · Payment Gateway · In-Person Payments · EFTPOS · Point-of-Sale · Online Payments · Tap to Pay
 
-## Developer resources
+## Tyro Payments on APIs.io
 
-- Developer landing: https://www.tyro.com/resources/developer/
-- Tyro Connect docs: https://docs.connect.tyro.com/
-- API reference (App Partners): https://docs.connect.tyro.com/app/apis/
-- Authentication: https://docs.connect.tyro.com/app/authentication
-- Webhooks: https://docs.connect.tyro.com/app/webhooks
-- Status: https://status.tyro.com/
-- GitHub: https://github.com/tyro
+Everything profiled for Tyro Payments is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tyro/](https://apis.io/providers/tyro/)** — or go straight to one of the APIs or properties below.
 
-## APIs
+### APIs (21)
 
-All served from `https://api.tyro.com/connect`, authenticated with OpenID Connect / OAuth 2.0.
-Machine-readable OpenAPI 3.1.0 documents for each are harvested verbatim into [`openapi/`](openapi/).
+- [Tyro Payments Bookings API](https://apis.io/apis/tyro/tyro-bookings-api/) — The Bookings API from Tyro Payments — 2 operation(s) for bookings.
+- [Tyro Payments Connections API](https://apis.io/apis/tyro/tyro-connections-api/) — The Connections API from Tyro Payments — 1 operation(s) for connections.
+- [Tyro Payments Locations API](https://apis.io/apis/tyro/tyro-locations-api/) — The Locations API from Tyro Payments — 2 operation(s) for locations.
+- [Tyro Payments Loyalty API](https://apis.io/apis/tyro/tyro-loyalty-api/) — The Loyalty API from Tyro Payments — 1 operation(s) for loyalty.
+- [Tyro Payments Member API](https://apis.io/apis/tyro/tyro-member-api/) — The Member API from Tyro Payments — 1 operation(s) for member.
+- [Tyro Payments Menus API](https://apis.io/apis/tyro/tyro-menus-api/) — The Menus API from Tyro Payments — 2 operation(s) for menus.
+- [Tyro Payments Merchants API](https://apis.io/apis/tyro/tyro-merchants-api/) — The Merchants API from Tyro Payments — 7 operation(s) for merchants.
+- [Tyro Payments Onboarding API](https://apis.io/apis/tyro/tyro-onboarding-api/) — The Onboarding API from Tyro Payments — 1 operation(s) for onboarding.
+- [Tyro Payments Orders API](https://apis.io/apis/tyro/tyro-orders-api/) — The Orders API from Tyro Payments — 2 operation(s) for orders.
+- [Tyro Payments Pay Methods API](https://apis.io/apis/tyro/tyro-pay-methods-api/) — The Pay Methods API from Tyro Payments — 2 operation(s) for pay methods.
+- [Tyro Payments Pay Refunds API](https://apis.io/apis/tyro/tyro-pay-refunds-api/) — The Pay Refunds API from Tyro Payments — 2 operation(s) for pay refunds.
+- [Tyro Payments Pay Requests API](https://apis.io/apis/tyro/tyro-pay-requests-api/) — The Pay Requests API from Tyro Payments — 4 operation(s) for pay requests.
+- [Tyro Payments API](https://apis.io/apis/tyro/tyro-payments-api/) — The Payments API from Tyro Payments — 1 operation(s) for payments.
+- [Tyro Payments Readers API](https://apis.io/apis/tyro/tyro-readers-api/) — The Readers API from Tyro Payments — 2 operation(s) for readers.
+- [Tyro Payments Referrals API](https://apis.io/apis/tyro/tyro-referrals-api/) — The Referrals API from Tyro Payments — 2 operation(s) for referrals.
+- [Tyro Payments Refunds API](https://apis.io/apis/tyro/tyro-refunds-api/) — The Refunds API from Tyro Payments — 1 operation(s) for refunds.
+- [Tyro Payments Registered Card API](https://apis.io/apis/tyro/tyro-registered-card-api/) — The Registered Card API from Tyro Payments — 1 operation(s) for registered card.
+- [Tyro Payments Reporting API](https://apis.io/apis/tyro/tyro-reporting-api/) — The Reporting API from Tyro Payments — 2 operation(s) for reporting.
+- [Tyro Payments Sales API](https://apis.io/apis/tyro/tyro-sales-api/) — The Sales API from Tyro Payments — 2 operation(s) for sales.
+- [Tyro Payments Tables API](https://apis.io/apis/tyro/tyro-tables-api/) — The Tables API from Tyro Payments — 2 operation(s) for tables.
+- [Tyro Payments Transactions API](https://apis.io/apis/tyro/tyro-transactions-api/) — The Transactions API from Tyro Payments — 2 operation(s) for transactions.
 
-**Payments**
+### Published properties
 
-- **Pay API** — server-side companion to Tyro.js and mobile SDKs for online card acceptance:
-  pay requests, saved pay methods (tokenization), refunds, 3-D Secure, Apple Pay / Google Pay.
-- **Pay Terminal API** — drive Tyro EFTPOS terminals in-store from a Point of Sale.
-- **Embedded Payments API** — Tap to Pay on iPhone / Android (SoftPOS) card-present transactions.
-- **Refunds API** — search prior Tyro transactions and issue refunds.
-- **Reporting API** — merchant settlement and transaction reporting for reconciliation.
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-**Hospitality & POS network**
+#### AsyncAPI (1)
 
-- **Ordering API** — send food/retail orders into merchant POS systems.
-- **Booking API** — exchange reservation/booking information with POS.
-- **Menu API** — sync published menu / catalogue data from POS to app partners.
-- **Tables Management API** — table (floor-plan) data for pay-at-table workflows.
-- **Sales Data API** — itemised sales transaction data from POS.
-- **Loyalty Data API** — connect loyalty/rewards providers to Tyro merchants.
-- **Location API** — resolve merchant location details by Tyro Connect location id.
-- **Referrals API** — submit and track merchant referrals into Tyro.
+Event-driven and webhook contracts.
 
-## Other surfaces
+- [Tyro Webhooks](https://apis.io/asyncapis/tyro/tyro-webhooks/)
 
-- **Tyro eCommerce (MPGS)** — enterprise online card gateway, white-labelled Mastercard Payment
-  Gateway Services, documented at `tyro.gateway.mastercard.com` (Mastercard-owned spec).
-- **Tyro Point of Sale (Integrated EFTPOS)** — legacy terminal integration docs at
-  `docs.integrated-eftpos.tyro.com`.
-- **Tyro Health** — separate health claims/payments product line with its own developer hub at
-  `tyrohealth.com/developers`.
+#### MCP servers (1)
 
-## Authentication
+Model Context Protocol servers that expose the API to agents.
 
-OpenID Connect / OAuth 2.0 (Auth0-backed).
+- [tyro-connect](https://apis.io/servers/tyro/tyro-connect/)
 
-- Issuer: `https://auth.connect.tyro.com/`
-- Token endpoint: `https://auth.connect.tyro.com/oauth/token`
-- Discovery: `https://auth.connect.tyro.com/.well-known/openid-configuration`
-- Flows: Client Credentials (server-to-server / POS cloud), Device Authorization (POS instances)
+#### Agentic access (1)
 
----
+Which operations an agent can call, which act, and which need a human in the loop.
 
-Maintained by [Kin Lane](https://apievangelist.com) — kin@apievangelist.com — as part of the
-[API Evangelist](https://apievangelist.com) network.
+- [Tyro Agentic Access](https://apis.io/agentic-access/tyro/tyro-agentic-access/)
+
+#### JSON Schema (41)
+
+The data models the API reads and writes.
+
+- [Booking](https://apis.io/schemas/tyro/tyro-booking/)
+- [Connection Response](https://apis.io/schemas/tyro/tyro-create-connection-response/)
+- [Request body to create a test payment](https://apis.io/schemas/tyro/tyro-create-test-payment/)
+- [Request body to deregister a member's card](https://apis.io/schemas/tyro/tyro-deregister-member-card-request/)
+- [Request body to deregister a member](https://apis.io/schemas/tyro/tyro-deregister-member-request/)
+- [Embedded Payments Transaction Response](https://apis.io/schemas/tyro/tyro-embedded-payments-transaction-response/)
+- [Existing Order](https://apis.io/schemas/tyro/tyro-existing-order/)
+- [Get order](https://apis.io/schemas/tyro/tyro-get-order/)
+- [Online/Offline status response](https://apis.io/schemas/tyro/tyro-heartbeat-response/)
+- [Line Item](https://apis.io/schemas/tyro/tyro-line-item/)
+- [List Refunds Response](https://apis.io/schemas/tyro/tyro-list-refunds-response/)
+- [Location](https://apis.io/schemas/tyro/tyro-location/)
+- [Loyalty Activity object](https://apis.io/schemas/tyro/tyro-loyalty-activity/)
+- [Loyalty Card object](https://apis.io/schemas/tyro/tyro-loyalty-card/)
+- [Menu](https://apis.io/schemas/tyro/tyro-menu/)
+- [Merchant](https://apis.io/schemas/tyro/tyro-merchant/)
+- [Merchant](https://apis.io/schemas/tyro/tyro-merchant-object/)
+- [Request body to submit a merchant onboarding decision](https://apis.io/schemas/tyro/tyro-merchant-onboarding-decision-request/)
+- [Merchant onboarding request response](https://apis.io/schemas/tyro/tyro-merchant-onboarding-request-response/)
+- [Money Positive Amount](https://apis.io/schemas/tyro/tyro-money-positive/)
+- [Money Positive Amount With Description](https://apis.io/schemas/tyro/tyro-money-positive-with-description/)
+- [New booking request](https://apis.io/schemas/tyro/tyro-new-booking-request/)
+- [New Order](https://apis.io/schemas/tyro/tyro-new-order/)
+- [New Pay Request](https://apis.io/schemas/tyro/tyro-new-pay-request/)
+- [New Pay Request](https://apis.io/schemas/tyro/tyro-new-pay-request-2/)
+- …and 16 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Tyro Context](https://apis.io/jsonld/tyro/tyro-context/)
+
+#### Collections (13)
+
+Postman and Open Collection request collections.
+
+- [Booking API](https://apis.io/collections/tyro/open-tyro-connect-booking/)
+- [Location API](https://apis.io/collections/tyro/open-tyro-connect-locations/)
+- [Loyalty Data API](https://apis.io/collections/tyro/open-tyro-connect-loyalty/)
+- [Menu API](https://apis.io/collections/tyro/open-tyro-connect-menu/)
+- [Ordering API for App Partners](https://apis.io/collections/tyro/open-tyro-connect-ordering/)
+- [Pay API](https://apis.io/collections/tyro/open-tyro-connect-pay/)
+- [Referrals API](https://apis.io/collections/tyro/open-tyro-connect-referrals/)
+- [Refunds API](https://apis.io/collections/tyro/open-tyro-connect-refunds/)
+- [Reporting API](https://apis.io/collections/tyro/open-tyro-connect-reporting/)
+- [Sales Data API](https://apis.io/collections/tyro/open-tyro-connect-sales/)
+- [Table API](https://apis.io/collections/tyro/open-tyro-connect-tables/)
+- [Embedded Payments API](https://apis.io/collections/tyro/open-tyro-pos-embedded-payments/)
+- [Pay Terminal API](https://apis.io/collections/tyro/open-tyro-pos-pay-terminal/)
+
+#### Overlays (21)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Tyro Bookings Api Overlay](https://apis.io/overlays/tyro/tyro-bookings-api-overlay/)
+- [Tyro Connections Api Overlay](https://apis.io/overlays/tyro/tyro-connections-api-overlay/)
+- [Tyro Locations Api Overlay](https://apis.io/overlays/tyro/tyro-locations-api-overlay/)
+- [Tyro Loyalty Api Overlay](https://apis.io/overlays/tyro/tyro-loyalty-api-overlay/)
+- [Tyro Member Api Overlay](https://apis.io/overlays/tyro/tyro-member-api-overlay/)
+- [Tyro Menus Api Overlay](https://apis.io/overlays/tyro/tyro-menus-api-overlay/)
+- [Tyro Merchants Api Overlay](https://apis.io/overlays/tyro/tyro-merchants-api-overlay/)
+- [Tyro Onboarding Api Overlay](https://apis.io/overlays/tyro/tyro-onboarding-api-overlay/)
+- [Tyro Orders Api Overlay](https://apis.io/overlays/tyro/tyro-orders-api-overlay/)
+- [Tyro Pay Methods Api Overlay](https://apis.io/overlays/tyro/tyro-pay-methods-api-overlay/)
+- [Tyro Pay Refunds Api Overlay](https://apis.io/overlays/tyro/tyro-pay-refunds-api-overlay/)
+- [Tyro Pay Requests Api Overlay](https://apis.io/overlays/tyro/tyro-pay-requests-api-overlay/)
+- [Tyro Payments Api Overlay](https://apis.io/overlays/tyro/tyro-payments-api-overlay/)
+- [Tyro Readers Api Overlay](https://apis.io/overlays/tyro/tyro-readers-api-overlay/)
+- [Tyro Referrals Api Overlay](https://apis.io/overlays/tyro/tyro-referrals-api-overlay/)
+- [Tyro Refunds Api Overlay](https://apis.io/overlays/tyro/tyro-refunds-api-overlay/)
+- [Tyro Registered Card Api Overlay](https://apis.io/overlays/tyro/tyro-registered-card-api-overlay/)
+- [Tyro Reporting Api Overlay](https://apis.io/overlays/tyro/tyro-reporting-api-overlay/)
+- [Tyro Sales Api Overlay](https://apis.io/overlays/tyro/tyro-sales-api-overlay/)
+- [Tyro Tables Api Overlay](https://apis.io/overlays/tyro/tyro-tables-api-overlay/)
+- [Tyro Transactions Api Overlay](https://apis.io/overlays/tyro/tyro-transactions-api-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Tyro Payments API Rules](https://apis.io/rules/tyro/tyro-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Tyro Authentication](https://apis.io/security/tyro/tyro-authentication/)
+- [Tyro Domain Security](https://apis.io/security/tyro/tyro-domain-security/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Tyro Rate Limits](https://apis.io/rate-limits/tyro/tyro-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.tyro.com/)
+- [Documentation](https://docs.connect.tyro.com/)
+- [Getting started](https://docs.connect.tyro.com/app/authentication)
+- [API reference](https://docs.connect.tyro.com/app/apis/)
+- [Pricing](https://www.tyro.com/pricing/)
+- [Support](https://www.tyro.com/contact-us/)
+- [Blog](https://www.tyro.com/blog/)
+- [Security](https://www.tyro.com/security/)
+- [Terms of service](https://www.tyro.com/legal/website-terms-of-use/)
+- [Privacy policy](https://www.tyro.com/privacy-policy/)
+- [GitHub](https://github.com/tyro)
+- [Status](https://status.tyro.com/)
+
+## API Evangelist rating
+
+**Kin Score 40.2** — developing · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 78.6 |
+| Contract quality | 60.3 |
+| Contract governance | 18.2 |
+| Operational transparency | 42.1 |
+| Developer ergonomics | 49.4 |
+| Access clarity | 0.0 |
+
+**Agent readiness 42.3** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | documented (partial credit) |
+| MCP Server | — |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | documented (partial credit) |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | yes |
+| Agent Skills | derived (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | — |
+
+**Regulatory alignment 22.3** — Payments
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tyro/](https://apis.io/providers/tyro/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Tyro Payments: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/tyro/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
